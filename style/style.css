@@ -52,45 +52,6 @@ main {
   margin: auto;
 }
 
-main section:first-child {
-  text-align: center;
-  padding: 40px 20px;
-}
-
-main section:first-child h2 {
-  font-size: 35px;
-  letter-spacing: 2px;
-}
-
-main section:first-child p {
-  font-size: 17px;
-  line-height: 1.8;
-}
-
-main section:first-child a {
-  display: inline-block;
-  background-color: #654638;
-  color: white;
-  text-decoration: none;
-  padding: 13px 30px;
-  margin: 15px;
-}
-
-main section:first-child a:hover {
-  background-color: #9b765e;
-}
-
-main section:first-child img {
-  width: 100vw;
-  height: 500px;
-  object-fit: cover;
-  display: block;
-  position: relative;
-  left: 50%;
-  transform: translateX(-50%);
-  margin-top: 25px;
-}
-
 main section {
   padding: 35px 15px;
   text-align: center;
@@ -103,7 +64,6 @@ main section h2 {
 
 article {
   display: inline-block;
-  vertical-align: top;
   box-sizing: border-box;
   width: 35%;
   margin: 2%;
@@ -115,9 +75,6 @@ article {
 article img {
   width: 230px;
   height: 230px;
-  min-width: 230px;
-  max-width: 230px;
-  object-fit: cover;
   display: block;
   margin: 0 auto;
 }
@@ -125,7 +82,6 @@ article img {
 article h3 {
   font-size: 21px;
   color: #3d2b24;
-  min-height: 50px;
 }
 
 article p {
@@ -166,6 +122,13 @@ footer h2 {
 footer p {
   font-size: 14px;
 }
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px 25px;
+}
 
 @media screen and (max-width: 600px) {
   header h1 {
@@ -181,16 +144,8 @@ footer p {
     width: 95%;
   }
 
-  article {
-    width: 85%;
-    margin: 15px auto;
-  }
-
-  article img {
-    height: 250px;
-  }
-
-  main section:first-child h2 {
-    font-size: 25px;
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
   }
 }
