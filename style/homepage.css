@@ -1,38 +1,71 @@
 main section:first-child {
   text-align: center;
   padding: 40px 20px;
+  background-color: #3d2b24;
+  color: #f5f0e8;
 }
 
 main section:first-child h2 {
   font-size: 35px;
   letter-spacing: 2px;
+  border-bottom: 0;
 }
 
 main section:first-child p {
+  max-width: 650px;
+  margin: 0 auto;
   font-size: 17px;
   line-height: 1.8;
 }
 
 main section:first-child a {
   display: inline-block;
-  background-color: #654638;
-  color: white;
+  background-color: #c9a982;
+  color: #3d2b24;
   text-decoration: none;
   padding: 13px 30px;
   margin: 15px;
 }
 
 main section:first-child a:hover {
-  background-color: #9b765e;
+  background-color: #f5f0e8;
 }
 
 main section:first-child img {
-  width: 100%;
+  width: 90%;
+  max-width: 1200px;
   height: auto;
   display: block;
-  position: relative;
-  margin-top: 25px;
+  margin: 25px auto 0;
 }
+
+main section {
+  margin: 30px 0;
+  padding: 45px 25px;
+  text-align: center;
+  background-color: #fffdf9;
+}
+
+main section h2 {
+  margin-top: 0;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #c9a982;
+}
+
+main section a {
+  display: inline-block;
+  background-color: #654638;
+  color: #fffdf9;
+  text-decoration: none;
+  padding: 12px 22px;
+  margin: 15px 8px;
+}
+
+main section a:hover {
+  background-color: #9b765e;
+  color: #fffdf9;
+}
+
 .category-cards,
 .featured-cards {
   display: flex;
@@ -42,15 +75,46 @@ main section:first-child img {
   gap: 25px;
 }
 
+.category-cards article {
+  flex: 1 1 200px;
+  max-width: 250px;
+}
+
+.featured-cards article {
+  flex: 1 1 200px;
+  max-width: 250px;
+}
+
 article {
+  display: block;
   box-sizing: border-box;
   flex: 1 1 250px;
   max-width: 320px;
+  margin: 0;
+  padding: 20px;
+  background-color: #f5f0e8;
+  text-align: center;
 }
 
 article img {
   width: 100%;
   max-width: 230px;
+  height: 230px;
+  display: block;
+  margin: 0 auto;
+}
+
+article h3 {
+  margin: 18px 0 10px;
+  font-size: 20px;
+}
+
+article p {
+  line-height: 1.6;
+}
+
+main section article a {
+  margin: 10px 0 0;
 }
 
 main section:last-child ul {
@@ -59,6 +123,12 @@ main section:last-child ul {
   align-items: center;
   flex-wrap: wrap;
   gap: 15px;
+}
+
+main section:last-child ul li {
+  margin: 0;
+  padding: 12px 18px;
+  background-color: #f5f0e8;
 }
 
 @media screen and (max-width: 600px) {
@@ -71,9 +141,18 @@ main section:last-child ul {
     height: 250px;
   }
 
+  main section {
+    padding: 30px 18px;
+  }
+
   main section:first-child h2 {
     font-size: 25px;
   }
+
+  main section:first-child img {
+    width: 100%;
+  }
+
   .category-cards,
   .featured-cards {
     flex-direction: column;
