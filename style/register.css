@@ -1,0 +1,66 @@
+main .register-section {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 560px;
+  margin: 50px auto;
+  padding: 35px;
+  background-color: #fffdf9;
+  text-align: left;
+}
+
+main .register-section h2 {
+  text-align: center;
+}
+
+.register-form label {
+  display: block;
+  margin: 16px 0 7px;
+  font-weight: bold;
+}
+
+.register-form input {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #c9a982;
+  background-color: #fffdf9;
+  color: #3d2b24;
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+
+.register-form input:focus {
+  outline: 2px solid #c9a982;
+}
+
+.register-form button {
+  display: block;
+  width: 100%;
+  margin: 24px 0 0;
+  padding: 13px;
+  border: 0;
+  background-color: #654638;
+  color: #fffdf9;
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+
+.register-form button:hover {
+  background-color: #9b765e;
+}
+
+.register-login {
+  margin: 20px 0 0;
+  text-align: center;
+}
+
+.register-login a {
+  color: #654638;
+}
+
+@media screen and (max-width: 600px) {
+  main .register-section {
+    padding: 25px 18px;
+  }
+}
