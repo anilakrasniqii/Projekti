@@ -64,3 +64,8 @@ main .login-section h2 {
     padding: 25px 18px;
   }
 }
+
+.login-form input[type="checkbox"] {
+  display: inline;
+  width: auto;
+}
