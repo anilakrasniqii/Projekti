@@ -132,3 +132,86 @@ main section:last-child a:hover {
     margin: 15px auto;
   }
 }
+
+main > section:first-child,
+main > section:nth-child(2),
+main > section:nth-child(3) {
+  position: relative;
+  min-height: 390px;
+  padding: 45px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+main > section:first-child h2,
+main > section:first-child p,
+main > section:nth-child(3) h2,
+main > section:nth-child(3) p {
+  width: 54%;
+  max-width: 600px;
+  margin-left: 0;
+  margin-right: 0;
+  text-align: left;
+}
+
+main > section:first-child img,
+main > section:nth-child(3) img {
+  position: absolute;
+  top: 45px;
+  right: 4%;
+  width: 36%;
+  max-width: 390px;
+  max-height: 300px;
+  margin: 0;
+}
+
+main > section:nth-child(2) h2,
+main > section:nth-child(2) p {
+  width: 54%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: 0;
+  text-align: right;
+}
+
+main > section:nth-child(2) img {
+  position: absolute;
+  top: 45px;
+  left: 4%;
+  width: 36%;
+  max-width: 390px;
+  max-height: 300px;
+  margin: 0;
+}
+
+@media screen and (max-width: 800px) {
+  main > section:first-child,
+  main > section:nth-child(2),
+  main > section:nth-child(3) {
+    min-height: 0;
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  main > section:first-child h2,
+  main > section:first-child p,
+  main > section:nth-child(2) h2,
+  main > section:nth-child(2) p,
+  main > section:nth-child(3) h2,
+  main > section:nth-child(3) p {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  main > section:first-child img,
+  main > section:nth-child(2) img,
+  main > section:nth-child(3) img {
+    position: static;
+    width: 100%;
+    max-width: 420px;
+    max-height: 300px;
+    margin: 25px auto 0;
+  }
+}

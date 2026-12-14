@@ -64,3 +64,27 @@ main .register-section h2 {
     padding: 25px 18px;
   }
 }
+.register-password-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.register-form .register-password-toggle input {
+  display: inline-block;
+  width: auto;
+  margin: 0;
+  padding: 0;
+}
+
+.register-form .register-password-toggle label {
+  margin: 0;
+  font-weight: normal;
+}
+
+.register-message {
+  margin: 16px 0 0;
+  color: #654638;
+  line-height: 1.5;
+}

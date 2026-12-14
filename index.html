@@ -7,6 +7,7 @@
 
     <link rel="stylesheet" href="style/style.css" />
     <link rel="stylesheet" href="style/homepage.css" />
+    <script src="javascript/homepage.js" defer></script>
   </head>
 
   <body>
@@ -32,7 +33,7 @@
 
         <p>
           Discover unique second-hand clothes, timeless pieces and affordable
-          fashion.
+          fashion just for the girls.
         </p>
 
         <a href="shop.html">Explore Collection</a>
@@ -47,28 +48,28 @@
             <h3>Jackets</h3>
             <img src="images/jackets.jpg" alt="Second hand jackets" />
             <p>Find your perfect vintage jacket.</p>
-            <a href="shop.html">Shop Jackets</a>
+            <a href="shop.html#jackets">Shop Jackets</a>
           </article>
 
           <article>
             <h3>Jeans</h3>
             <img src="images/jeans.jpg" alt="Vintage jeans" />
             <p>Classic denim for every style.</p>
-            <a href="shop.html">Shop Jeans</a>
+            <a href="shop.html#pants">Shop Jeans</a>
           </article>
 
           <article>
             <h3>Dresses</h3>
             <img src="images/dressess.jpg" alt="Second hand dresses" />
             <p>Unique dresses for every occasion.</p>
-            <a href="shop.html">Shop Dresses</a>
+            <a href="shop.html#dresses">Shop Dresses</a>
           </article>
 
           <article>
             <h3>Tops</h3>
             <img src="images/topss.png" alt="Vintage tops" />
             <p>Everyday pieces with a special touch.</p>
-            <a href="shop.html">Shop Tops</a>
+            <a href="shop.html#tops">Shop Tops</a>
           </article>
         </div>
       </section>
@@ -79,29 +80,37 @@
           <article>
             <img src="images/fustani.jpg" alt="Vintage black dress" />
             <h3>Black Vintage Dress</h3>
-            <p>Price: €20</p>
-            <a href="shop.html">View Product</a>
+            <p class="featured-price" data-price="20">Price: €20</p>
+            <button class="view-product-button" type="button">
+              View Product
+            </button>
           </article>
 
           <article>
             <img src="images/produkti4.jpg" alt="White vintage shirt" />
             <h3>Classic White Shirt</h3>
-            <p>Price: €10</p>
-            <a href="shop.html">View Product</a>
+            <p class="featured-price" data-price="10">Price: €10</p>
+            <button class="view-product-button" type="button">
+              View Product
+            </button>
           </article>
 
           <article>
             <img src="images/produkti5.jpg" alt="Vintage black bag" />
             <h3>Black Vintage Bag</h3>
-            <p>Price: €15</p>
-            <a href="shop.html">View Product</a>
+            <p class="featured-price" data-price="15">Price: €15</p>
+            <button class="view-product-button" type="button">
+              View Product
+            </button>
           </article>
 
           <article>
             <img src="images/produkti6.jpg" alt="Pink Vintage Top" />
             <h3>Pink Vintage Top</h3>
-            <p>Price: €10</p>
-            <a href="shop.html">View Product</a>
+            <p class="featured-price" data-price="10">Price: €10</p>
+            <button class="view-product-button" type="button">
+              View Product
+            </button>
           </article>
         </div>
       </section>
@@ -127,6 +136,66 @@
           <li>More sustainable fashion</li>
           <li>New finds every week</li>
         </ul>
+      </section>
+      <section class="homepage-checkout-overlay">
+        <div class="homepage-checkout-panel">
+          <button
+            class="homepage-checkout-close"
+            type="button"
+            aria-label="Close"
+          >
+            &times;
+          </button>
+          <div class="homepage-product-view">
+            <p class="homepage-checkout-label">STANÉ product</p>
+            <div class="homepage-checkout-product">
+              <div class="homepage-checkout-image-wrap">
+                <img class="homepage-checkout-image" src="" alt="" />
+              </div>
+              <div class="homepage-checkout-info">
+                <p class="homepage-checkout-category">Featured Finds</p>
+                <h2 class="homepage-checkout-title"></h2>
+                <p class="homepage-checkout-price"></p>
+                <div class="homepage-size-selection">
+                  <p>Size:</p>
+                  <button class="homepage-size-button" type="button">32</button>
+                  <button class="homepage-size-button" type="button">34</button>
+                  <button class="homepage-size-button" type="button">36</button>
+                  <button class="homepage-size-button" type="button">38</button>
+                  <button class="homepage-size-button" type="button">40</button>
+                </div>
+                <div class="homepage-quantity-selection">
+                  <p>Quantity:</p>
+                  <button class="homepage-quantity-decrease" type="button">
+                    −
+                  </button>
+                  <span class="homepage-quantity">1</span>
+                  <button class="homepage-quantity-increase" type="button">
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="homepage-checkout-costs">
+              <p>Delivery: €5</p>
+              <p class="homepage-checkout-total"></p>
+            </div>
+            <div class="homepage-checkout-actions">
+              <button class="homepage-add-to-bag" type="button">
+                ADD TO BAG
+              </button>
+              <button class="homepage-card-payment" type="button">
+                VISA / MASTERCARD CHECKOUT
+              </button>
+            </div>
+          </div>
+          <div class="homepage-login-view homepage-view-hidden">
+            <p class="homepage-checkout-label">Account required</p>
+            <h2>Log in first</h2>
+            <p class="homepage-checkout-message">You have to log in first.</p>
+            <a class="homepage-login-link" href="login.html">Log in</a>
+          </div>
+        </div>
       </section>
     </main>
 
